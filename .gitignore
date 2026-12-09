@@ -1,0 +1,18 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Checkpoints & datasets
+*.pt
+*.pth
+*.ckpt
+*.hevc
+*.zip
+comma2k19/
+comma2k19_cache/
+
+# OS
+.DS_Store
